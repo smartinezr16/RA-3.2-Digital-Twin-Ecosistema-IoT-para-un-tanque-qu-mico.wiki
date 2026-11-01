@@ -184,7 +184,7 @@ Conseguimos que cada combinación encendiera el LED correspondiente.
 
 **Figura 3.** Montaje completo del Arduino Uno y la protoboard.
 
-<img width="3779" height="2928" alt="Montaje fisico" src="https://github.com/user-attachments/assets/895039a1-1061-4e95-b4a8-de925876420a" />
+<img width="884" height="616" alt="image" src="https://github.com/user-attachments/assets/621105ef-0180-47b0-8f66-ff71dc6b64d8" />
 
 ## 6. Funcionamiento de los niveles del tanque
 
